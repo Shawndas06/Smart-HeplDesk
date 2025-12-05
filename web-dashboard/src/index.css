@@ -1,0 +1,244 @@
+@import '@mantine/core/styles.css';
+@import '@mantine/notifications/styles.css';
+@import '@mantine/dates/styles.css';
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.ui-card {
+  transition: transform 180ms ease, box-shadow 180ms ease, background 300ms ease;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+.ui-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+}
+
+.ui-badge-count {
+  transition: transform 150ms ease, color 200ms ease;
+  font-weight: 700;
+}
+.ui-badge-count:hover {
+  transform: scale(1.08);
+}
+
+.ui-fade-in {
+  animation: ui-fade-in 400ms ease backwards;
+}
+@keyframes ui-fade-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ui-gradient-blue { 
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+}
+.ui-gradient-orange { 
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  color: white;
+}
+.ui-gradient-green { 
+  background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+  color: white;
+}
+.ui-gradient-red { 
+  background: linear-gradient(135deg, #e17055 0%, #d63031 100%);
+  color: white;
+}
+
+.ui-location-card {
+  transition: all 200ms ease;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+}
+.ui-location-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  border-color: rgba(0,0,0,0.12);
+}
+
+.ui-header-gradient {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  box-shadow: 0 4px 20px rgba(30, 60, 114, 0.3);
+}
+
+.ui-button-primary {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  border: none;
+  transition: all 200ms ease;
+}
+.ui-button-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(30, 60, 114, 0.4);
+}
+
+.ui-table-row {
+  transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 8px;
+  margin: 2px 0;
+}
+.ui-table-row:hover {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  transform: scale(1.01);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Progress bar enhancements */
+.mantine-Progress-root {
+  background: linear-gradient(90deg, #e9ecef 0%, #f8f9fa 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mantine-Progress-bar {
+  background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.mantine-Progress-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: progressShimmer 2s infinite;
+}
+
+@keyframes progressShimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Tab enhancements */
+.mantine-Tabs-list {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  padding: 4px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mantine-Tabs-tab {
+  border-radius: 8px;
+  transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 600;
+}
+
+.mantine-Tabs-tab:hover {
+  background: rgba(30, 60, 114, 0.1);
+  transform: translateY(-1px);
+}
+
+.mantine-Tabs-tab[data-active] {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(30, 60, 114, 0.3);
+}
+
+/* Modal enhancements */
+.mantine-Modal-content {
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.mantine-Modal-header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  border-radius: 16px 16px 0 0;
+  margin: -1px -1px 0 -1px;
+}
+
+/* Image enhancements */
+.mantine-Image-root {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mantine-Image-root:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Enhanced card animations */
+.ui-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.ui-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.5s;
+}
+
+.ui-card:hover::before {
+  left: 100%;
+}
+
+/* Button enhancements */
+.ui-button-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.ui-button-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.ui-button-primary:hover::before {
+  left: 100%;
+}
+
+/* Header shimmer effect */
+.ui-header-gradient {
+  position: relative;
+  overflow: hidden;
+}
+
+.ui-header-gradient::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(255, 255, 255, 0.1) 0%, transparent 50%, rgba(255, 255, 255, 0.1) 100%);
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
